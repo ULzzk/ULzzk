@@ -15,8 +15,8 @@
 
 ## 📊 GitHub Stats
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=redbloodking&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=redbloodking&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ULzzk&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ULzzk&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 ## 🔗 Connect with Me
@@ -24,7 +24,7 @@
   <a href="https://space.bilibili.com/1297986322" target="_blank">
     <img src="https://img.shields.io/badge/Bilibili-FE7398?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili" />
   </a>
-  <a href="https://github.com/redbloodking" target="_blank">
+  <a href="https://github.com/ULzzk" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <!-- 如需添加邮箱，取消下方注释并替换为你的邮箱
