@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="103" height="26" viewBox="0 0 103 26" role="img" aria-label="Homepage">
+  <rect width="103" height="26" rx="5" fill="#344963"/>
+  <g fill="none" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="13" r="7"/><ellipse cx="15" cy="13" rx="3" ry="7"/><path d="M8 13h14"/></g>
+  <text x="30" y="17.5" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="white">Homepage</text>
+</svg>
