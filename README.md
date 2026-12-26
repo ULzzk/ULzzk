@@ -1,37 +1,7 @@
-<div align="center">
+![K1M — Neural signals, EEG and BCI](./assets/signal-field.svg)
 
-# Hi there 👋, I'm K1M
+## Reading brainwaves
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=450&lines=Undergraduate+at+SUSTech;BioMedical+Engineering+Student;EEG+%26+BCI+Enthusiast)](https://git.io/typing-svg)
+I study biomedical engineering at **SUSTech**. I’m interested in what we can learn from EEG signals and how to use them in brain–computer interfaces. Lately, I’ve been exploring deep learning for medical signal analysis.
 
-</div>
-
-## 🧑‍💻 About Me
-- 🎓 Undergraduate at **Southern University of Science and Technology (SUSTech)**
-- 🔬 Majoring in Biomedical Engineering, focused on EEG signal processing & Brain-Computer Interface
-- 🎮 Bilibili content creator
-- 🌱 Currently learning deep learning & medical signal analysis
-
-
-## 📊 GitHub Stats
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ULzzk&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ULzzk&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
-## 🔗 Connect with Me
-<div align="center">
-  <a href="https://space.bilibili.com/1297986322" target="_blank">
-    <img src="https://img.shields.io/badge/Bilibili-FE7398?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili" />
-  </a>
-  <a href="https://github.com/ULzzk" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <!-- 如需添加邮箱，取消下方注释并替换为你的邮箱
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  -->
-</div>
-
-
+[Browse my repositories ↗](https://github.com/ULzzk?tab=repositories)　·　[Find me on Bilibili ↗](https://space.bilibili.com/1297986322)
