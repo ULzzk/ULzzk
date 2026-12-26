@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/k1m-dark.svg">
-  <img src="./assets/k1m-light.svg" width="148" alt="K1M">
+  <source media="(max-width: 640px)" srcset="./assets/cortex-mobile.png">
+  <img src="./assets/cortex-desktop.png" width="100%" alt="K1M · Biomedical engineering · EEG and BCI. A point-cloud rendering of the cerebral cortex.">
 </picture>
 
-I study biomedical engineering at SUSTech, with a focus on EEG and brain–computer interfaces.
+At **SUSTech**, I study EEG signal processing and brain–computer interfaces.
 
-[Repositories](https://github.com/ULzzk?tab=repositories) · [Bilibili](https://space.bilibili.com/1297986322)
+[Repositories ↗](https://github.com/ULzzk?tab=repositories) &nbsp;·&nbsp; [Bilibili ↗](https://space.bilibili.com/1297986322)
