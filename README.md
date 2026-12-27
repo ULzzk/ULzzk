@@ -1,6 +1,6 @@
 # K1M
 
-[![Personal homepage](./assets/homepage-badge.svg)](https://ulzzk.github.io/) &nbsp; [![Bilibili](./assets/bilibili-badge.svg)](https://space.bilibili.com/1297986322)
+[![Personal homepage](./assets/homepage-badge.svg)](https://ulzzk.github.io/)
 
 I’m an undergraduate studying biomedical engineering at the **Southern University of Science and Technology (SUSTech)**.
 
